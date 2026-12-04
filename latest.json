@@ -1,11 +1,11 @@
 {
-  "version": "0.1.4",
-  "notes": "Aether 0.1.4",
-  "pub_date": "2026-11-27T10:40:33.216Z",
+  "version": "0.1.5",
+  "notes": "Aether 0.1.5",
+  "pub_date": "2026-12-04T21:56:54.521Z",
   "platforms": {
     "macos-universal": {
-      "url": "https://github.com/AetherLabsHQ/AetherApp/releases/download/v0.1.4/Aether_v0.1.4_universal.app.tar.gz",
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSFBUUWNGa203ZGovSmFFSzU3K29TZ05DUER1aEUzQkh6eGRtV2JRNnNvQzlKekdoMkwvRUFXc05IclVFOGpZdVRwS3lJV1dPYkFhNC9GOXNZNXI2VVAyTG9hNHMxdndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1Nzc1OTE2CWZpbGU6QWV0aGVyLmFwcC50YXIuZ3oKbnMxL3hlcVdLOFNQMlpmV2lRb2xDK3cwT2VRMm9BeDhCSEc2Sml6YlJSOFJyZWZvZGVDUERtRnhVdm5EazRLMGZDTDdzNlFaTXQvV3dLTDNtQndSQkE9PQo="
+      "url": "https://github.com/AetherLabsHQ/AetherApp/releases/download/v0.1.5/Aether_v0.1.5_universal.app.tar.gz",
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUSFBUUWNGa203ZHZiaG9od0phYnNvb3VYKytFZFlsS1luM3NUQWpvWmtsdjlyeXJoYXVRbGtrRDJVM2dpVTltYWNIWkFmbmlBSHZMOHU4QlFFTHdrdjBaMmY4SWFRNEF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDIxMzExCWZpbGU6QWV0aGVyLmFwcC50YXIuZ3oKSmxaZk56d0RBTUZKTlo4UUdvb0hrc1pZYWlMVVRJK2x6ZnJ2NThSYk84bUZoNFRsTjluS1dFRUVieHJvTHhRMDMveEpkaTdqUHFEUndDd2luNkJ3REE9PQo="
     }
   }
 }
