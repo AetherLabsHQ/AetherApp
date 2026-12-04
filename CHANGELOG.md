@@ -2,6 +2,18 @@
 
 All notable Aether releases are documented here. The public release repository receives a copy of this file without the closed-source application code.
 
+## [0.1.5] - 2026-12-04
+
+Aether 0.1.5 brings more ways to edit Flows, work with text, and preview content without leaving your current view.
+
+- **Flows.** Change the content type of a node while keeping its children in place. Edit shared tags, properties, and notes for selected nodes, and navigate larger Flows with improved scrolling and connectors.
+- **Text and media.** Text cards show formatted content in databases. Add audio, video, and PDFs from the database Add menu, and open files and documents in updated preview overlays.
+- **Search and keyboard navigation.** Find text within a document. Use Space to preview selected database content and Shift+Space to start reordering cards, rows, tabs, and sidebar pins. Arrow keys move the item, Space drops it, and Escape cancels.
+- **Duplicate by dragging.** Hold Option while dragging a database card or document block to copy it. Copied notes and connections can be edited independently.
+- **Vault integrity.** Re-adding a link from Trash preserves its notes and tags. You can permanently delete a Flow and a database it references in the same operation.
+
+On first open, Aether backs up an existing vault before upgrading its schema. Aether 0.1.4 can open that backup if you need to roll back.
+
 ## [0.1.4] - 2026-11-27
 
 Aether 0.1.4 makes it easier to return to your work and organize content across a vault.
@@ -18,8 +30,8 @@ A larger update with new ways to capture quick notes, organize your vault, and c
 
 ### Added
 
-- **Flows:** Arrange pages and text snippets in a visual tree. Add existing content, drag nodes to reorganize branches, collapse sections, and focus on a subtree. Customize the layout with groups and labels.
-- **Text snippets:** Capture small notes in a compact editor with Markdown formatting, tags, and a choice of destination. Preview snippets without leaving your current view, or open them in a dedicated view. Convert a snippet into a page when you need more room.
+- **Flows:** Arrange pages and text in a visual tree. Add existing content, drag nodes to reorganize branches, collapse sections, and focus on a subtree. Customize the layout with groups and labels.
+- **Text:** Capture small notes in a compact editor with Markdown formatting, tags, and a choice of destination. Preview text without leaving your current view, or open it in a dedicated view. Convert text into a page when you need more room.
 - **Folders:** Organize pages and databases without duplicating their content. Drag items into folders from the sidebar and other views.
 - **Kanban databases:** Organize database items into columns, alongside gallery and table layouts.
 - **Audio and video assets:** Store recordings and videos in your vault, add them to databases, and play them in the app using native playback with seeking. Video thumbnails are generated locally with WebKit. Audio waveforms use cached summaries generated with bounded memory, also shown as audio thumbnails.
@@ -38,7 +50,7 @@ A larger update with new ways to capture quick notes, organize your vault, and c
 - **Property conversion:** Change property types while carrying over compatible values. Conversion uses best effort; values that cannot fit the new type become unassigned.
 - **Drag and drop:** Reorder database items, tabs, sidebar pins, and configuration lists more consistently. Pin content by dragging titles, tabs, or nested page icons to the sidebar.
 - **Sidebar menus:** Right-click a pinned item to rename it, inspect it, or unpin it, including when the sidebar is collapsed. Inspecting an item no longer requires opening it.
-- **All items:** Standalone links, images, PDFs, audio, video, and text snippets appear alongside pages and databases. Separate Flow and Text snippet filters make content easier to find; folders stay in navigation.
+- **All items:** Standalone links, images, PDFs, audio, video, and text appear alongside pages and databases. Separate Flow and Text filters make content easier to find; folders stay in navigation.
 - Improved image, PDF, video, and audio viewing, plus clearer document thumbnails aligned to the top of cards.
 - Generated thumbnails follow light and dark mode, with improved cache invalidation when content or appearance changes.
 - Improved block selection, drag-handle menus, folder navigation, and document editing.
