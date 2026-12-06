@@ -2,6 +2,12 @@
 
 All notable Aether releases are documented here. The public release repository receives a copy of this file without the closed-source application code.
 
+## [0.1.6] - 2026-12-06
+
+- **Aether accounts.** Create an account or sign in through your browser during onboarding or from Settings → Accounts. Account details and sign-out are available in the app.
+- Accounts are optional. Your vaults remain local and accessible offline; account credentials are stored securely outside the vault.
+- Fixed an editor crash that could occur when switching pages or tabs while the editor view was being remounted.
+
 ## [0.1.5] - 2026-12-04
 
 Aether 0.1.5 brings more ways to edit Flows, work with text, and preview content without leaving your current view.
@@ -11,8 +17,6 @@ Aether 0.1.5 brings more ways to edit Flows, work with text, and preview content
 - **Search and keyboard navigation.** Find text within a document. Use Space to preview selected database content and Shift+Space to start reordering cards, rows, tabs, and sidebar pins. Arrow keys move the item, Space drops it, and Escape cancels.
 - **Duplicate by dragging.** Hold Option while dragging a database card or document block to copy it. Copied notes and connections can be edited independently.
 - **Vault integrity.** Re-adding a link from Trash preserves its notes and tags. You can permanently delete a Flow and a database it references in the same operation.
-
-On first open, Aether backs up an existing vault before upgrading its schema. Aether 0.1.4 can open that backup if you need to roll back.
 
 ## [0.1.4] - 2026-11-27
 
